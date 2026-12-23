@@ -1,0 +1,20 @@
+{
+    "name": "gomyx/tsvlint",
+    "description": "TSV file linter for PHP: validates tab-separated rows against a column schema of types, required fields and allowed values, with line numbers.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "experimental"
+    ],
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "TsvLint\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
